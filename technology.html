@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="assetsavicon-32x32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow:wght@400;700&family=Bellefair&display=swap"
+          rel="stylesheet">
+    <title>Frontend Mentor | Technology</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="body body_theme_technology">
+<header class="body__header header">
+    <a href="#" class="header__logo logo">
+        <img class="logo__image" src="assets/shared/logo.svg" alt="Space home" height="48" width="48"/>
+    </a>
+    <button type="button" class="header__button-nav button button_theme_main-nav" aria-label="menu"
+            aria-expanded="false"
+            aria-controls="main-navigation"></button>
+    <nav id="main-navigation" class="header__navigation navigation navigation_theme_main-nav" aria-label="main menu"
+         data-visible="false">
+        <ul class="navigation__list list list_theme_main-nav">
+            <li class="list__item list__item_margin-left">
+                <a class="list__link link link_theme_main-nav nav-link nav-item" href="index.html"
+                   aria-current="page"><span class="link__number" aria-hidden="true">00</span>Home</a>
+            </li>
+            <li class="list__item">
+                <a class="list__link link link_theme_main-nav nav-link nav-item" href="destination.html"><span
+                        class="link__number" aria-hidden="true">01</span>Destination</a>
+            </li>
+            <li class="list__item">
+                <a class="list__link link link_theme_main-nav nav-link nav-item" href="crew.html"><span
+                        class="link__number" aria-hidden="true">02</span>Crew</a>
+            </li>
+            <li class="list__item">
+                <a class="list__link link link_theme_main-nav nav-link nav-item link-active"
+                   href="technology.html"><span
+                        class="link__number" aria-hidden="true">03</span>Technology</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<div class="body__container">
+    <main class="body__main body__main_technology main main_theme_technology">
+        <h1 class="main__h1 main__h1_theme_technology h1 h1_theme_all-pages"><span aria-hidden="true">03</span><span
+                class="h1__all-pages">Space launch 101</span></h1>
+        <div class="main__wrapper main__wrapper_theme_technology">
+            <div class="main__image main__image_technology">
+                <picture class="picture" aria-hidden="true">
+                    <img class="picture__img picture__img_technology img img_theme_technology"
+                         src="assets/technology/image-launch-vehicle-portrait.jpg"
+                         alt="launch vehicle">
+                </picture>
+            </div>
+            <div class="main__tabs main__tabs_technology tabs tabs_theme_technology">
+                <div class="tabs__tablist tabs__tablist_technology" role="tablist" aria-label="Technology">
+                    <button
+                            class="tabs__tab tabs__tab_technology"
+                            type="button"
+                            role="tab"
+                            aria-selected="true"
+                            aria-controls="panel-1"
+                            id="tab-1"
+                            tabindex="0">
+                        <span class="sr-only">Launch vehicle</span>
+                        <span class="tabs__tab-number" aria-hidden="true">1</span>
+                    </button>
+                    <button
+                            class="tabs__tab tabs__tab_technology"
+                            type="button"
+                            role="tab"
+                            aria-selected="false"
+                            aria-controls="panel-1"
+                            id="tab-2"
+                            tabindex="-1">
+                        <span class="sr-only">Spaceport</span>
+                        <span class="tabs__tab-number" aria-hidden="true">2</span>
+                    </button>
+                    <button
+                            class="tabs__tab tabs__tab_technology"
+                            type="button"
+                            role="tab"
+                            aria-selected="false"
+                            aria-controls="panel-1"
+                            id="tab-3"
+                            tabindex="-1">
+                        <span class="sr-only">Space capsule</span>
+                        <span class="tabs__tab-number" aria-hidden="true">3</span>
+                    </button>
+                </div>
+                <div class="tabs__tabpanel" id="panel-1" role="tabpanel" tabindex="0"
+                     aria-labelledby="tab-1"
+                     data-name="technology">
+                    <div class="tabs__wrapper tab-wrapper">
+                        <div class="tab-wrapper__image sr-only">
+                            <picture class="picture">
+                                <img class="picture__img picture__img_technology img img_theme_technology"
+                                     src="assets/technology/image-launch-vehicle-portrait.jpg"
+                                     alt="launch vehicle">
+                            </picture>
+                        </div>
+                        <div class="tab-wrapper__description">
+                            <div class="tab-wrapper__content content">
+                                <h2 class="content__h2 content__h2_technology h2 h2_theme_all-pages h2_technology"><span
+                                        class="h2__all-pages">THE TERMINOLOGY…</span><span class="h2__technology">Launch vehicle</span></h2>
+                                <p class="content__description content__description_technology description">
+                                    A launch vehicle or carrier rocket is a rocket-propelled vehicle used to carry a
+                                    payload from Earth's surface to space, usually to Earth orbit or beyond. Our WEB-X
+                                    carrier rocket is the most powerful in operation. Standing 150 metres tall, it's
+                                    quite an awe-inspiring sight on the launch pad!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+</body>
+</html>

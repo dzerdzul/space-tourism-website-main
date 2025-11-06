@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="assetsavicon-32x32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow:wght@400;700&family=Bellefair&display=swap"
+          rel="stylesheet">
+    <title>Frontend Mentor | Destination</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="body body_theme_destination">
+<header class="body__header header">
+    <a href="#" class="header__logo logo">
+        <img class="logo__image" src="assets/shared/logo.svg" alt="Space home" height="48" width="48"/>
+    </a>
+    <button type="button" class="header__button-nav button button_theme_main-nav" aria-label="menu"
+            aria-expanded="false"
+            aria-controls="main-navigation"></button>
+    <nav id="main-navigation" class="header__navigation navigation navigation_theme_main-nav" aria-label="main menu"
+         data-visible="false">
+        <ul class="navigation__list list list_theme_main-nav">
+            <li class="list__item list__item_margin-left">
+                <a class="list__link link link_theme_main-nav nav-link nav-item" href="index.html"
+                   aria-current="page"><span class="link__number" aria-hidden="true">00</span>Home</a>
+            </li>
+            <li class="list__item">
+                <a class="list__link link link_theme_main-nav nav-link nav-item link-active" href="destination.html"><span
+                        class="link__number" aria-hidden="true">01</span>Destination</a>
+            </li>
+            <li class="list__item">
+                <a class="list__link link link_theme_main-nav nav-link nav-item" href="crew.html"><span
+                        class="link__number" aria-hidden="true">02</span>Crew</a>
+            </li>
+            <li class="list__item">
+                <a class="list__link link link_theme_main-nav nav-link nav-item" href="technology.html"><span
+                        class="link__number" aria-hidden="true">03</span>Technology</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="body__main main">
+    <h1 class="main__h1 h1 h1_theme_all-pages"><span aria-hidden="true">01</span><span class="h1__all-pages">Pick your destination</span></h1>
+    <div class="main__wrapper">
+        <div class="main__image">
+            <picture class="picture" aria-hidden="true">
+                <source srcset="assets/destination/image-moon.webp" type="image/webp">
+                <img class="picture__img img img_theme_destination" src="assets/destination/image-moon.png" alt="Moon">
+            </picture>
+        </div>
+        <div class="main__tabs tabs">
+            <div class="tabs__tablist" role="tablist" aria-label="Destination">
+                <button
+                        class="tabs__tab tabs__tab_has-line"
+                        type="button"
+                        role="tab"
+                        aria-selected="true"
+                        aria-controls="panel-1"
+                        id="tab-1"
+                        tabindex="0">
+                    Moon
+                </button>
+                <button
+                        class="tabs__tab tabs__tab_has-line"
+                        type="button"
+                        role="tab"
+                        aria-selected="false"
+                        aria-controls="panel-1"
+                        id="tab-2"
+                        tabindex="-1">
+                    Mars
+                </button>
+                <button
+                        class="tabs__tab tabs__tab_has-line"
+                        type="button"
+                        role="tab"
+                        aria-selected="false"
+                        aria-controls="panel-1"
+                        id="tab-3"
+                        tabindex="-1">
+                    Europa
+                </button>
+                <button
+                        class="tabs__tab tabs__tab_has-line"
+                        type="button"
+                        role="tab"
+                        aria-selected="false"
+                        aria-controls="panel-1"
+                        id="tab-4"
+                        tabindex="-1">
+                    Titan
+                </button>
+            </div>
+            <div class="tabs__tabpanel" id="panel-1" role="tabpanel" tabindex="0" aria-labelledby="tab-1" data-name="destinations">
+                <div class="tabs__wrapper tab-wrapper">
+                    <div class="tab-wrapper__image sr-only">
+                        <picture class="picture">
+                            <source srcset="assets/destination/image-moon.webp" type="image/webp">
+                            <img class="picture__img img" src="assets/destination/image-moon.png" alt="Moon">
+                        </picture>
+                    </div>
+                    <div class="tab-wrapper__description">
+                        <div class="tab-wrapper__content content">
+                            <h2 class="content__h2 h2 h2_theme_destination">Moon</h2>
+                            <p class="content__description description">
+                                See our planet as you’ve never seen it before. A perfect relaxing trip away to help
+                                regain perspective and come back refreshed. While you’re there, take in some history
+                                by visiting the Luna 2 and Apollo 11 landing sites.
+                            </p>
+                        </div>
+                        <div class="tab-wrapper__avg">
+                            <div class="avg">
+                                <h3 class="avg__text avg-text">Avg. distance</h3>
+                                <p class="avg__distance avg-dt">384,400 km</p>
+                            </div>
+                            <div class="avg">
+                                <h3 class="avg__text avg-text">Est. travel time</h3>
+                                <p class="avg__travel avg-dt">3 days</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+</body>
+</html>

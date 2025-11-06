@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="assetsavicon-32x32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow:wght@400;700&family=Bellefair&display=swap"
+          rel="stylesheet">
+    <title>Frontend Mentor | Space tourism website</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="body body_theme_home">
+<header class="body__header header">
+    <a href="#" class="header__logo logo">
+        <img class="logo__image" src="assets/shared/logo.svg" alt="Space home" height="48" width="48"/>
+    </a>
+    <button type="button" class="header__button-nav button button_theme_main-nav" aria-label="menu"
+            aria-expanded="false"
+            aria-controls="main-navigation"></button>
+    <nav id="main-navigation" class="header__navigation navigation navigation_theme_main-nav" aria-label="main menu"
+         data-visible="false">
+        <ul class="navigation__list list list_theme_main-nav">
+            <li class="list__item list__item_margin-left">
+                <a class="list__link link link_theme_main-nav nav-link nav-item link-active" href="index.html"
+                   aria-current="page"><span class="link__number" aria-hidden="true">00</span>Home</a>
+            </li>
+            <li class="list__item">
+                <a class="list__link link link_theme_main-nav nav-link nav-item" href="destination.html"><span
+                        class="link__number" aria-hidden="true">01</span>Destination</a>
+            </li>
+            <li class="list__item">
+                <a class="list__link link link_theme_main-nav nav-link nav-item" href="crew.html"><span
+                        class="link__number" aria-hidden="true">02</span>Crew</a>
+            </li>
+            <li class="list__item">
+                <a class="list__link link link_theme_main-nav nav-link nav-item" href="technology.html"><span
+                        class="link__number" aria-hidden="true">03</span>Technology</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="body__main body__main_margin-top main main_theme_home">
+    <div class="main__content content">
+        <h1 class="content__h1 h1 h1_theme_home">So, you want to travel to<span class="h1__home">Space</span></h1>
+        <p class="content__description description">
+            Let’s face it; if you want to go to space, you might as well genuinely go to
+            outer space and not hover kind of on the edge of it. Well sit back, and relax
+            because we’ll give you a truly out of this world experience!
+        </p>
+    </div>
+    <div class="main__figure">
+        <a class="main__link link link_theme_explore" href="destination.html">Explore</a>
+    </div>
+</main>
+</body>
+</html>
